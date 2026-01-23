@@ -18,11 +18,11 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank
+    @NotBlank(message = "insira um nome")
     private String name;
-    @NotBlank
+    @NotBlank(message = "insira um email")
     private String email;
-    @NotBlank
+    @NotBlank(message = "insira uma senha")
     private String password;
-    private String phone_user;
+    private String phone_number;
 }

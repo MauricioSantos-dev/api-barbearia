@@ -14,7 +14,7 @@ public class Barber {
     private String email;
     @NotBlank
     private String senha;
-    private String phone_user;
+    private String phone_number;
 
     @ManyToOne
     @JoinColumn(name = "barbershop_id")
